@@ -9,6 +9,8 @@ This loop is driven by changes to the game state.
 The current Moment will change game state values after it completes.
 All remaining Moments are then evaluated and only the ones which meet their gating conditions are included in the choice list.
 
+(??) The story is not limited to a single thread. Multiple story threads can be played at the same time and influence each other. 
+
 ## The game editor
 The editor allow you to navigate and edit live game objects in real-time. It also links with the game proper so the editor always navigates to the current game moment being played.
 
